@@ -1,1 +1,1 @@
-This page will contain information about the Editor scripts
+This page will contain information about the Editor Tools
